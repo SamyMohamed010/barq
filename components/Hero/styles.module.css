@@ -1,0 +1,31 @@
+.hero {
+  width: 100%;
+  height: 100vh; /* عشان تاخد طول الشاشة */
+  padding: 15px 0;
+  overflow: hidden;
+  background-image: url("/images/heroimage.png"); /* لاحظ الباث */
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.heroLogo {
+    position: relative;
+    width: 700px;
+    height: 700px;
+}
+.heroText {
+    color: var(--second-color);
+}
+.marqueeContainer {
+    overflow: hidden;
+    color: var(--second-color);
+    font-size: 30px;
+    white-space: nowrap;
+}
+@media(max-width: 767px) {
+    .heroLogo {
+        width: 500px;
+        height: 500px;
+    }
+}

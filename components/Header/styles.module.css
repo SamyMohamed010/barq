@@ -1,0 +1,120 @@
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1%;
+    background-color: transparent;
+}
+
+.moblieHeader {
+    display: none;
+}
+
+.middelSide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+}
+
+.headerLink {
+    color: var(--second-color);
+    text-decoration: none;
+    font-size: 30px;
+    border-radius: 28px;
+    padding: 7px;
+    transition: .3s;
+}
+
+.headerLink:hover {
+    color: var(--background-color);
+    background-color: var(--second-color);
+}
+
+.contact {
+    background-color: var(--second-color);
+    text-decoration: none;
+    font-size: 30px;
+    color: var(--background-color);
+    border-radius: 28px;
+    padding: 7px;
+    transition: .3s;
+}
+
+.contact:hover {
+    background-color: #9ab81f;
+}
+
+.leftSide {
+    position: relative;
+    width: 200px;
+    height: 200px;
+}
+
+.mobileBar {
+    display: none;
+}
+
+@media(max-width: 767px) {
+    .header {
+        display: none;
+    }
+    .moblieHeader {
+        width: 100%;
+        height: 80px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding: 15px 1%;
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        transition: .3s;
+    }
+    .moblieHeader.active {
+        height: 300px;
+    }
+    .head {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .leftSide {
+        position: relative;
+        width: 80px;
+        height: 80px;
+    }
+
+    .rightSide button {
+        background-color: transparent;
+        border: none;
+        color: var(--second-color);
+        font-size: 25px;
+    }
+
+    .body {
+        width: 100%;
+        display: flex;
+        justify-content: start;
+        align-items: start;
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px 1%;
+    }
+    .moblieLinks {
+        text-decoration: none;
+        color: var(--second-color);
+        font-size: 20px;
+    }
+}

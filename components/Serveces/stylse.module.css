@@ -1,0 +1,46 @@
+.serveces {
+    width: 100%;
+    height: fit-content;
+    background-color: var(--backgournd-color);
+    padding: 70px 0;
+}
+.content {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+    margin-top: 100px;
+}
+.contentBox {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1%;
+}
+.card {
+    width: 40%;
+    height: 80px;
+    border-radius: 8px;
+    background-color: white;
+    padding: 15px 2%;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 25px;
+    cursor: pointer;
+    transition: .3s;
+}
+.card:hover {
+    transform: translateY(-20px);
+}
+.card p {
+    font-size: 30px;
+    color: var(--backgournd-color);
+}
+.card .icon {
+    color: #6d7e27;
+    font-size: 40px;
+}
